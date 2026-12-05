@@ -1,0 +1,7 @@
+# Pacote frutas - pasta: C:\Users\Kanex\FRUTAS
+fruta-credit-control
+fruta-master-export
+fruta-prompt-builder
+fruta-roteiro
+fruta-video-audit
+verification-before-completion

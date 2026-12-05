@@ -1,0 +1,21 @@
+# Pacote nova-pasta-videos - pasta: C:\Users\Kanex\OneDrive\Desktop\Nova pasta
+3d-modeling
+animation
+asset-optimization
+blender
+blender-3d-modeling
+blender-animation
+blender-automation
+caveman
+defuddle
+modeling
+rigging
+scenario-blender-animation
+scenario-blender-expert
+shader-techniques
+sound-effects
+speech-to-text
+systematic-debugging
+text-to-speech
+texturing
+verification-before-completion

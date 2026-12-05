@@ -45,13 +45,13 @@ A lista completa de ferramentas disponíveis nesta sessão do Codex está em fer
 
 - README.md e README_RESTAURACAO.md: página inicial e roteiro de reinstalação.
 - Restore-PC.ps1: importa o manifesto WinGet; pode restaurar ferramentas globais npm e pacotes Python 3.12/3.14 se os runtimes estiverem instalados.
-- Restore-GrokSkillBackup.ps1: clona o backup de skills em uma pasta separada, sem substituir a biblioteca.
+- Restore-GrokSkillBackup.ps1: clona o backup privado grok em pasta separada. Restore-SkillsAndTools.ps1 restaura os arquivos locais incluídos neste repositório.
 - programas-pacotes-e-atalhos.csv: registro do Windows, Appx/MSIX da conta atual, menu Iniciar, comandos no PATH, pacotes globais npm/Python e runtimes .NET.
 - winget-packages.json, winget-itens-excecao.csv e winget-export-diagnostics.txt: pacote e diagnóstico do WinGet.
 - jogos-detectados.csv: jogos/plataformas detectados por manifestos e pelo registro.
 - hardware-do-pc.json, drivers-instalados.csv e interpreters-python.csv: especificações, drivers e runtimes sem IDs de hardware ou número de série.
-- skills-e-localizacoes.csv, agentes-locais.csv e plugins-em-cache.csv: skills, agentes e cache local.
-- skills-ausentes-no-backup-grok.csv: 200 nomes locais não encontrados no backup privado grok.
+- skills-e-localizacoes.csv, agentes-locais.csv e plugins-em-cache.csv: inventário de skills, agentes e cache. skills-and-tools/sources/ contém 21.501 arquivos reais, incluindo recursos e scripts, aproximadamente 394,74 MiB.
+- skills-ausentes-no-backup-grok.csv: 200 nomes locais não encontrados no backup privado grok; os arquivos locais coletados também estão em skills-and-tools/sources/.
 - variaveis-de-ambiente-apenas-nomes.csv: nomes e escopos, sem valores.
 - ferramentas-disponiveis-na-sessao.csv: 1.006 nomes exatos de APIs da sessão Codex.
 
@@ -91,7 +91,7 @@ A tabela agrupa as 1.006 funções que esta sessão expôs. Os nomes completos e
 
 ## Skills e backup
 
-A biblioteca local contém 686 nomes distintos. O backup privado grok contém skills em outra estrutura; 200 nomes da biblioteca local não aparecem no backup. Veja skills-ausentes-no-backup-grok.csv antes de formatar. O CSV de skills registra caminhos e nomes; os conteúdos das skills não foram copiados para este repositório.
+A biblioteca local contém 686 nomes distintos. O backup privado grok contém skills em outra estrutura; 200 nomes da biblioteca local não aparecem no backup. Veja skills-ausentes-no-backup-grok.csv antes de formatar. A cópia inclui os arquivos de skills, scripts, ferramentas e recursos das quatro origens listadas em skills-and-tools/README.md. Foram excluídos históricos .git e 22 arquivos sinalizados por possível conteúdo sensível; skills-tools-secret-scan.csv registra somente caminhos e regras, nunca valores.
 
 ## Escopo e limites
 - Os volumes G: e H: foram identificados, mas não foram percorridos recursivamente; a busca de jogos ficou nos manifestos dos launchers e pastas comuns.
@@ -102,5 +102,6 @@ A biblioteca local contém 686 nomes distintos. O backup privado grok contém sk
 - `Get-AppxPackage -AllUsers` foi negado pelo Windows; por isso os pacotes Appx de outras contas não puderam ser confirmados.
 - Programas portáteis em pastas arbitrárias, ambientes virtuais de Python, arquivos executáveis que não constam nos registros nem no PATH, jogos em launchers sem manifesto acessível e dispositivos/perfis de outras contas podem não aparecer.
 - `Skills-Biblioteca\skills` é um catálogo local (696 arquivos encontrados), não prova que cada item esteja instalado/ativo. O cache de plugins pode conter versões antigas.
+
 
 

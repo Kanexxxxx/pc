@@ -1,0 +1,5 @@
+# Pacote vitraya - pasta: C:\Users\Kanex\VitrayaEtapas\1-whatsapp
+design-taste-frontend
+frontend-design-direction
+image-to-code
+loop-design-check

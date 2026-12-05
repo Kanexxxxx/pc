@@ -1,0 +1,3 @@
+# Pacote claude-hub - pasta: C:\Users\Kanex\Claude-Hub
+financas-pessoais
+nota-rapida

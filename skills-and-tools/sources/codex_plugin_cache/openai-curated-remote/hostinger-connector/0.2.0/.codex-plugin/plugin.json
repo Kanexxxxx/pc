@@ -1,0 +1,58 @@
+{
+  "name": "hostinger-connector",
+  "version": "0.2.0",
+  "description": "Manage your Hostinger account from your coding agent: deploy sites and apps, connect domains, fix broken websites, keep WordPress updated, migrate from another host, audit your hosting, and work with domains, DNS, VPS, email and stores.",
+  "author": {
+    "name": "Hostinger",
+    "email": "support@hostinger.com",
+    "url": "https://www.hostinger.com"
+  },
+  "homepage": "https://www.hostinger.com/connector",
+  "repository": "https://github.com/hostinger/api-mcp-server",
+  "license": "MIT",
+  "keywords": [
+    "hosting",
+    "deployment",
+    "wordpress",
+    "domains",
+    "dns",
+    "ssl",
+    "migration",
+    "vps",
+    "ecommerce",
+    "node.js"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Hostinger Connector",
+    "shortDescription": "Deploy and manage your hosting",
+    "longDescription": "Manage your Hostinger account from wherever you write code. Deploy a static site, a Node.js app, a PHP app or a WordPress plugin straight from the project you have open, and set up auto-deploy from GitHub or GitLab. Connect your own domain without losing email records, and get SSL in place. When a site is down, slow or failing to build, the plugin finds the cause and fixes it once you agree. It keeps WordPress sites updated and patched, moves sites over from other hosts with testing before DNS changes, and audits the whole account into a prioritised to-do list. You can also build a new site from a prompt, with an optional store or WordPress blog, and work with domains, DNS, VPS, email and subscriptions. The plugin connects to Hostinger's hosted MCP server, and you sign in through your browser with the account you already have, so there is nothing to install and no API key to paste. It asks you first before anything destructive or billable. Deploying needs an agent with shell access.",
+    "developerName": "Hostinger International Ltd",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.hostinger.com/connector",
+    "supportURL": "https://support.hostinger.com",
+    "privacyPolicyURL": "https://www.hostinger.com/legal/privacy-policy",
+    "termsOfServiceURL": "https://www.hostinger.com/legal/universal-terms-of-service-agreement",
+    "defaultPrompt": [
+      "Deploy this project to Hostinger.",
+      "My website is down. Find out why and fix it.",
+      "Audit my Hostinger account and tell me what needs attention."
+    ],
+    "brandColor": "#673DE6",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/hostinger/SKILL.md",
+      "publication": {
+        "release_notes": "Rebuilt on Hostinger's hosted MCP server (mcp.hostinger.com) with browser sign-in, so Node.js and local servers are no longer needed. New task-based skills: deploy-to-hosting, connect-domain, troubleshoot-website, maintain-wordpress, migrate-to-hosting, audit-hosting and hostinger-headless. The hostinger skill now connects the hosted server and offers to remove the local servers that version 0.1.0 set up."
+      }
+    }
+  }
+}

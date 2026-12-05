@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "higgsfield": {
+      "url": "https://openai-mcp.higgsfield.ai/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "cimd"
+            },
+            "authorizationUrl": "https://openai-mcp.higgsfield.ai/oauth2/authorize",
+            "tokenUrl": "https://openai-mcp.higgsfield.ai/oauth2/token"
+          }
+        }
+      }
+    }
+  }
+}

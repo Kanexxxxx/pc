@@ -1,0 +1,19 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "App developer"
+  },
+  "description": "Portal oficial privado do Aprendiz+ com API de sa\u00fade e registro autenticado de eventos Asaas.",
+  "interface": {
+    "capabilities": [],
+    "category": "Other",
+    "defaultPrompt": null,
+    "developerName": "App developer",
+    "displayName": "Aprendiz+",
+    "longDescription": "Portal oficial privado do Aprendiz+ com API de sa\u00fade e registro autenticado de eventos Asaas.",
+    "shortDescription": "Portal oficial privado do Aprendiz+ com API de sa\u00fade e registro autenticado de eventos Asaas.",
+    "websiteURL": "https://aprendiz-oficial.santa-rpb-rodrigues6.chatgpt.site"
+  },
+  "name": "dev-7003268076208191b8e258509b026f14",
+  "version": "1.0.0"
+}
