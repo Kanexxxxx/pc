@@ -1,0 +1,10 @@
+logs/
+*.log
+*.env
+.env
+.env.*
+secrets/
+credentials/
+*.pem
+*.pfx
+*.key

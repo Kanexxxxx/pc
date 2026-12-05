@@ -1,0 +1,289 @@
+{
+	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
+	"CreationDate" : "2026-12-05T11:52:14.186-00:00",
+	"Sources" : 
+	[
+		{
+			"Packages" : 
+			[
+				{
+					"PackageIdentifier" : "Streamlabs.Streamlabs",
+					"Version" : "1.21.9"
+				},
+				{
+					"PackageIdentifier" : "xAI.GrokBot",
+					"Version" : "1.2.3"
+				},
+				{
+					"InitialCustomSwitches" : "/ALLOWDOWNGRADE=1",
+					"PackageIdentifier" : "Git.Git",
+					"Version" : "2.56.1.2"
+				},
+				{
+					"PackageIdentifier" : "KDE.Krita",
+					"Version" : "5.3.4.1"
+				},
+				{
+					"PackageIdentifier" : "Notepad++.Notepad++",
+					"Version" : "8.9.8"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.OneDrive",
+					"Version" : "26.212.1029.0006"
+				},
+				{
+					"PackageIdentifier" : "PostgreSQL.PostgreSQL.18",
+					"Version" : "18.6-3"
+				},
+				{
+					"PackageIdentifier" : "VideoLAN.VLC",
+					"Version" : "3.0.24"
+				},
+				{
+					"PackageIdentifier" : "RARLab.WinRAR",
+					"Version" : "7.23.0"
+				},
+				{
+					"PackageIdentifier" : "BlenderFoundation.Blender",
+					"Version" : "5.2.2"
+				},
+				{
+					"PackageIdentifier" : "Oracle.MySQLWorkbench",
+					"Version" : "< 26.10.0.1"
+				},
+				{
+					"PackageIdentifier" : "Google.GoogleDrive",
+					"Version" : "134.0.1.0"
+				},
+				{
+					"PackageIdentifier" : "Audacity.Audacity",
+					"Version" : "4.0.2.263060742"
+				},
+				{
+					"PackageIdentifier" : "EpicGames.EpicGamesLauncher",
+					"Version" : "1.3.210.0"
+				},
+				{
+					"PackageIdentifier" : "GitHub.cli",
+					"Version" : "2.103.3"
+				},
+				{
+					"PackageIdentifier" : "Nvidia.PhysX",
+					"Version" : "9.26.0904"
+				},
+				{
+					"PackageIdentifier" : "Google.Chrome",
+					"Version" : "158.0.8127.108"
+				},
+				{
+					"PackageIdentifier" : "OpenJS.NodeJS.24",
+					"Version" : "24.20.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.GameInput",
+					"Version" : "4.0.306.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VisualStudio.Community.Insiders",
+					"Version" : "18.13.12412.241"
+				},
+				{
+					"PackageIdentifier" : "Blizzard.BattleNet",
+					"Version" : "Unknown"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.Edge",
+					"Version" : "158.0.4370.61"
+				},
+				{
+					"PackageIdentifier" : "OBSProject.OBSStudio",
+					"Version" : "33.0.0"
+				},
+				{
+					"PackageIdentifier" : "Valve.Steam",
+					"Version" : "2.10.91.91"
+				},
+				{
+					"PackageIdentifier" : "EpicGames.EpicOnlineServices",
+					"Version" : "5.8.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2015+.x64",
+					"Version" : "14.51.36247.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2012.x86",
+					"Version" : "11.0.61030.0"
+				},
+				{
+					"PackageIdentifier" : "Python.Launcher",
+					"Version" : "3.12.10"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2015+.x86",
+					"Version" : "14.51.36247.0"
+				},
+				{
+					"PackageIdentifier" : "JangaFX.EmberGen",
+					"Version" : "1.2.10"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.DotNet.Runtime.8",
+					"Version" : "8.0.34"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2012.x64",
+					"Version" : "11.0.61030.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.DotNet.DesktopRuntime.8",
+					"Version" : "8.0.34"
+				},
+				{
+					"PackageIdentifier" : "Google.Antigravity",
+					"Version" : "2.38.0"
+				},
+				{
+					"PackageIdentifier" : "ByteDance.CapCut",
+					"Version" : "9.9.0.4252"
+				},
+				{
+					"PackageIdentifier" : "Discord.Discord",
+					"Version" : "1.0.9270"
+				},
+				{
+					"PackageIdentifier" : "GitHub.CopilotApp",
+					"Version" : "1.1.15"
+				},
+				{
+					"PackageIdentifier" : "Gyan.FFmpeg",
+					"Version" : "9.0.2"
+				},
+				{
+					"PackageIdentifier" : "Rufus.Rufus",
+					"Version" : "4.15"
+				},
+				{
+					"PackageIdentifier" : "Obsidian.Obsidian",
+					"Version" : "1.15.1"
+				},
+				{
+					"PackageIdentifier" : "Python.Python.3.12",
+					"Version" : "> 3.12.10"
+				},
+				{
+					"PackageIdentifier" : "Roblox.Roblox",
+					"Version" : "Unknown"
+				},
+				{
+					"PackageIdentifier" : "Telegram.TelegramDesktop",
+					"Version" : "7.5"
+				},
+				{
+					"PackageIdentifier" : "Google.AntigravityIDE",
+					"Version" : "2.9.0"
+				},
+				{
+					"PackageIdentifier" : "CharlesMilette.TranslucentTB",
+					"Version" : "2026.4.0.0"
+				},
+				{
+					"PackageIdentifier" : "Anthropic.Claude",
+					"Version" : "18.35363.0.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.AppInstaller",
+					"Version" : "1.29.379.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.DirectX",
+					"Version" : "9.29.1977.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.DotNet.Native.Runtime",
+					"Version" : "2.2.28604.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.PowerShell",
+					"Version" : "7.7.0.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.UI.Xaml.2.8",
+					"Version" : "8.2511.26001.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCLibs.Desktop.14",
+					"Version" : "14.0.33728.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCLibs.14",
+					"Version" : "14.0.33519.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.WindowsAppRuntime.1.2",
+					"Version" : "1.2.5"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.WindowsAppRuntime.1.6",
+					"Version" : "1.6.9"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.WindowsAppRuntime.1.7",
+					"Version" : "1.7.9"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.WindowsAppRuntime.1.8",
+					"Version" : "1.8.12"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.WindowsAppRuntime.2",
+					"Version" : "2.7.0.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.WindowsTerminal",
+					"Version" : "1.25.3131.0"
+				},
+				{
+					"PackageIdentifier" : "OpenAI.ChatGPT",
+					"Version" : "26.1123.13983.0"
+				},
+				{
+					"PackageIdentifier" : "Python.PythonInstallManager",
+					"Version" : "26.4.240.0"
+				},
+				{
+					"PackageIdentifier" : "Unity.UnityHub",
+					"Version" : "> 4.0.2.65535"
+				}
+			],
+			"SourceDetails" : 
+			{
+				"Argument" : "https://cdn.winget.microsoft.com/cache",
+				"Identifier" : "Microsoft.Winget.Source_8wekyb3d8bbwe",
+				"Name" : "winget",
+				"Type" : "Microsoft.PreIndexed.Package"
+			}
+		},
+		{
+			"Packages" : 
+			[
+				{
+					"PackageIdentifier" : "XP9M26RSCLNT88",
+					"Version" : "4.8.1"
+				},
+				{
+					"PackageIdentifier" : "XP9KHM4BK9FZ7Q",
+					"Version" : "1.149.0"
+				}
+			],
+			"SourceDetails" : 
+			{
+				"Argument" : "https://storeedgefd.dsx.mp.microsoft.com/v9.0",
+				"Identifier" : "StoreEdgeFD",
+				"Name" : "msstore",
+				"Type" : "Microsoft.Rest"
+			}
+		}
+	],
+	"WinGetVersion" : "1.29.380"
+}

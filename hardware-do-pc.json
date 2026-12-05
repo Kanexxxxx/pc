@@ -1,0 +1,33 @@
+{
+  "Computer": {
+    "Manufacturer": "ASUS",
+    "Model": "System Product Name",
+    "TotalPhysicalMemory": 17084563456
+  },
+  "CPU": {
+    "Name": "AMD Ryzen 7 5700X 8-Core Processor             ",
+    "NumberOfCores": 8,
+    "NumberOfLogicalProcessors": 16
+  },
+  "Motherboard": {
+    "Manufacturer": "ASUSTeK COMPUTER INC.",
+    "Product": "TUF GAMING A520M-PLUS II",
+    "Version": "Rev X.0x"
+  },
+  "GPU": {
+    "Name": "NVIDIA GeForce RTX 4060",
+    "DriverVersion": "32.0.16.2147",
+    "AdapterRAM": 4293918720
+  },
+  "BIOS": {
+    "Manufacturer": "American Megatrends Inc.",
+    "SMBIOSBIOSVersion": "3611",
+    "ReleaseDate": "2024-09-29T21:00:00-03:00"
+  },
+  "OperatingSystem": {
+    "Caption": "Microsoft Windows 11 Pro",
+    "Version": "10.0.26300",
+    "BuildNumber": "26300",
+    "OSArchitecture": "64 bits"
+  }
+}

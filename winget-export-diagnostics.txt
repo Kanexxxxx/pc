@@ -1,0 +1,117 @@
+Installed package is not available from any source: Armoury Crate Service
+Installed version of package is not available from any source: Git.Git 2.56.1.2 
+Installed package is not available from any source: Microsoft 365 Apps para Grandes Empresas - pt-br
+Installed package is not available from any source: Fotos
+Installed package is not available from any source: Riot Vanguard
+Installed package is not available from any source: Lords of the Fallen
+Installed package is not available from any source: Wallpaper Engine
+Installed package is not available from any source: TikTok LIVE Studio
+Installed package is not available from any source: Warsaw 2.55.1.2 64 bits
+Installed package is not available from any source: Microsoft Windows Application Compatibility Fix Database
+Installed package is not available from any source: ROG Live Service
+Installed package is not available from any source: Xbox Service
+Installed version of package is not available from any source: Oracle.MySQLWorkbench < 26.10.0.1 
+Installed package is not available from any source: ROGFontInstaller
+Installed package is not available from any source: iCloud Outlook
+Installed package is not available from any source: Microsoft Visual Studio Installer
+Installed package is not available from any source: ASUS DriverHub
+Installed package is not available from any source: NVIDIA Driver de gráficos 621.47
+Installed package is not available from any source: NVIDIA App 11.0.9.585
+Installed version of package is not available from any source: Nvidia.PhysX 9.26.0904 
+Installed package is not available from any source: NVIDIA FrameView SDK 1.9.12728.38614306
+Installed package is not available from any source: NVIDIA Driver de áudio HD 1.4.6.6
+Installed package is not available from any source: AURA lighting effect add-on x64
+Installed package is not available from any source: AMD Chipset Software
+Installed version of package is not available from any source: Blizzard.BattleNet Unknown 
+Installed package is not available from any source: Kaspersky
+Installed package is not available from any source: Kaspersky VPN
+Installed package is not available from any source: Kaspersky Password Manager
+Installed version of package is not available from any source: Microsoft.Edge 158.0.4370.61 
+Installed package is not available from any source: Overwatch
+Installed package is not available from any source: AURA Service
+Installed package is not available from any source: AURA lighting effect add-on
+Installed package is not available from any source: ASUS Framework Service
+Installed package is not available from any source: GeoGen version 0.5.6-beta
+Installed package is not available from any source: REDRAGON Gaming Mouse
+Installed package is not available from any source: SnDDR
+Installed package is not available from any source: LiquiGen version 1.0.10
+Installed package is not available from any source: Realtek Ethernet Controller Driver
+Installed package is not available from any source: ASUS Motherboard
+Installed version of package is not available from any source: JangaFX.EmberGen 1.2.10 
+Installed package is not available from any source: Realtek Audio Driver
+Installed package is not available from any source: Gerenciador de Senhas do Google
+Installed package is not available from any source: Riot Client 
+Exported package requires license agreement to install: TreeSize Free V4.8.1
+Installed version of package is not available from any source: Python.Python.3.12 > 3.12.10 
+Installed version of package is not available from any source: Roblox.Roblox Unknown 
+Installed package is not available from any source: Roblox Studio for Kanex  
+Installed package is not available from any source: μTorrent
+Installed version of package is not available from any source: Telegram.TelegramDesktop 7.5 
+Installed version of package is not available from any source: XP9KHM4BK9FZ7Q 1.149.0 
+Exported package requires license agreement to install: Microsoft Visual Studio Code (User)
+Installed package is not available from any source: WhatsApp
+Installed package is not available from any source: Armoury Crate
+Installed package is not available from any source: iCloud
+Installed package is not available from any source: Armoury Crate
+Installed version of package is not available from any source: Anthropic.Claude 18.35363.0.0 
+Installed package is not available from any source: JAMSoftware.TreeSizeFreeContextMenu
+Installed package is not available from any source: ShellEx Package
+Installed package is not available from any source: Extensão de Vídeo do Codificador AVC
+Installed package is not available from any source: Aprimoramentos de Compatibilidade de Aplicativos do Windows
+Installed version of package is not available from any source: Microsoft.AppInstaller 1.29.379.0 
+Installed version of package is not available from any source: Microsoft.DirectX 9.29.1977.0 
+Installed package is not available from any source: XBOX
+Installed package is not available from any source: Serviços de jogos
+Installed package is not available from any source: Extensão da Imagem HEIF
+Installed package is not available from any source: Extensões de Vídeo HEVC do Fabricante do Dispositivo
+Installed package is not available from any source: Microsoft Ink Handwriting Recognition (pt-BR)
+Installed package is not available from any source: Ink.Handwriting.pt-BR.1.0
+Installed package is not available from any source: Ink.Handwriting.pt-BR.1.0
+Installed package is not available from any source: Pacote de Experiência Local em Português (Brasil)
+Installed package is not available from any source: Extensão de Vídeo MPEG-2
+Installed package is not available from any source: Microsoft Edge
+Installed package is not available from any source: Microsoft .Net Native Framework Package 2.2
+Installed package is not available from any source: Microsoft .Net Native Framework Package 2.2
+Installed package is not available from any source: Microsoft.Office.ActionsServer
+Installed package is not available from any source: OfficePushNotificationsUtility
+Installed package is not available from any source: Fotos
+Installed package is not available from any source: OneDrive
+Installed package is not available from any source: Power Automate
+Installed package is not available from any source: Extensão de Imagem Raw
+Installed package is not available from any source: Ferramenta de Captura
+Installed package is not available from any source: Segurança do Windows
+Installed package is not available from any source: Aplicativo Start Experiences
+Installed package is not available from any source: Host de Experiência na Store
+Installed version of package is not available from any source: Microsoft.UI.Xaml.2.8 8.2511.26001.0 
+Installed package is not available from any source: Microsoft Visual C++ 2012 UWP Desktop Runtime Package
+Installed package is not available from any source: Microsoft Visual C++ 2012 UWP Desktop Runtime Package
+Installed package is not available from any source: Microsoft Visual C++ 2013 UWP Desktop Runtime Package
+Installed package is not available from any source: Microsoft Visual C++ 2013 UWP Desktop Runtime Package
+Installed package is not available from any source: Extensões de Vídeo VP9
+Installed package is not available from any source: Visual Studio Code
+Installed package is not available from any source: Extensões de Mídia da Web
+Installed package is not available from any source: Extensão de Imagem WebP
+Installed package is not available from any source: Widgets Platform Runtime
+Installed package is not available from any source: Fotos Microsoft
+Installed package is not available from any source: Calculadora Windows
+Installed package is not available from any source: Câmera do Windows
+Installed package is not available from any source: Hub de Comentários
+Installed package is not available from any source: Bloco de notas do Windows
+Installed package is not available from any source: Gravador de Som do Windows
+Installed package is not available from any source: Microsoft Store
+Installed package is not available from any source: Windows Package Manager Source (winget) V2
+Installed package is not available from any source: Xbox TCUI
+Installed package is not available from any source: Game Bar
+Installed package is not available from any source: Xbox Identity Provider
+Installed package is not available from any source: WinAppRuntime.Main.2
+Installed package is not available from any source: WinAppRuntime.Singleton
+Installed package is not available from any source: Windows Web Experience Pack
+Installed package is not available from any source: NVIDIA Control Panel
+Installed package is not available from any source: Notepad++
+Installed package is not available from any source: Codex Primary Runtime
+Installed package is not available from any source: Codex Primary Runtime
+Installed package is not available from any source: Realtek Audio Control
+Installed package is not available from any source: Spotify ‐ Músicas e Podcasts
+Installed version of package is not available from any source: Unity.UnityHub > 4.0.2.65535 
+Installed package is not available from any source: WinRAR
+Installed package is not available from any source: Local AI Manager for Microsoft 365
